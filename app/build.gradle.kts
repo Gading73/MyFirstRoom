@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "c14220073.myfirstroom"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "c14220073.myfirstroom"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 
